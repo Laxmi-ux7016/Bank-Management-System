@@ -157,7 +157,7 @@ elif menu == "👤 Account Details":
 
     st.markdown('<div class="card">', unsafe_allow_html=True)
 
-    acc = st.text_input("Account Number")
+    acc = st.text_input("Account Number")  
     pin = st.text_input("PIN", type="password")
 
     if st.button("Show Details"):

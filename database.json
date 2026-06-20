@@ -1,1 +1,42 @@
-[{"name": "laxmi", "age": 20, "email": "shuk@gmail.com", "accountNo.": "gv2j7l1y4zjT", "pin": 1234, "balance": 0}, {"name": "laxmi shukla", "age": 20, "email": "shuklalaxmi@7016gmail.com", "AccountNo.": "3ZA86XR81156", "pin": 9699, "balance": 0}, {"name": "laxmi ", "age": 20, "email": "shukla@gmail.com", "AccountNo.": "p4RQoD7t1D3K", "pin": 7865, "balance": 0}, {"name": "laxmi", "age": 20, "email": "shukla@gmail.com", "account_no": "0sHGJobFz059", "pin": 5656, "balance": 0}]
+[
+    {
+        "name": "laxmi",
+        "age": 20,
+        "email": "shuk@gmail.com",
+        "accountNo.": "gv2j7l1y4zjT",
+        "pin": 1234,
+        "balance": 0
+    },
+    {
+        "name": "laxmi shukla",
+        "age": 20,
+        "email": "shuklalaxmi@7016gmail.com",
+        "AccountNo.": "3ZA86XR81156",
+        "pin": 9699,
+        "balance": 0
+    },
+    {
+        "name": "laxmi ",
+        "age": 20,
+        "email": "shukla@gmail.com",
+        "AccountNo.": "p4RQoD7t1D3K",
+        "pin": 7865,
+        "balance": 0
+    },
+    {
+        "name": "laxmi",
+        "age": 20,
+        "email": "shukla@gmail.com",
+        "account_no": "0sHGJobFz059",
+        "pin": 5656,
+        "balance": 0
+    },
+    {
+        "name": "laxmi ",
+        "age": 20,
+        "email": "shuklalaxmi@gmail.com",
+        "account_no": "5RIu4oBg2aq3",
+        "pin": 4545,
+        "balance": 0
+    }
+]
